@@ -3,7 +3,7 @@
 import { FC, useState } from "react";
 import { motion } from "framer-motion";
 import scss from "./CalculatorPage.module.scss";
-import { LIGHTING_TYPES, ROOM_TYPES } from "@/lib/utils/constants";
+import { LIGHTING_TYPES } from "@/lib/utils/constants";
 import {
   performCalculation,
   CalculatorInput,
@@ -11,7 +11,6 @@ import {
   formatCurrency,
   formatEnergy,
   formatCO2,
-  formatNumber,
   generateRecommendations,
 } from "@/lib/utils/calculations";
 
@@ -310,7 +309,7 @@ const CalculatorPage: FC = () => {
             {!result ? (
               <div className={scss.emptyState}>
                 <div className={scss.emptyIcon}>📊</div>
-                <p>Заполните форму и нажмите "Рассчитать"</p>
+                <p>Заполните форму и нажмите Рассчитать</p>
               </div>
             ) : (
               <motion.div
@@ -396,9 +395,7 @@ const CalculatorPage: FC = () => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.5 }}
                 >
-                  <h3 className={scss.comparisonTitle}>
-                    Сравнение "до" и "после"
-                  </h3>
+                  <h3 className={scss.comparisonTitle}>Сравнение до и после</h3>
                   <div className={scss.comparisonBars}>
                     <div className={scss.comparisonItem}>
                       <div className={scss.comparisonLabel}>

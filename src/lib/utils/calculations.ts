@@ -3,7 +3,6 @@ import {
   CO2_EMISSION_FACTOR,
   LIGHTING_TYPES,
   WORKING_DAYS_PER_YEAR,
-  SOLUTIONS,
 } from "./constants";
 
 /**

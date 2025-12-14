@@ -8,7 +8,6 @@ import {
   DashboardData,
   formatDate,
 } from "@/lib/utils/dashboardData";
-import { formatEnergy, formatCO2 } from "@/lib/utils/calculations";
 
 const DashboardPage: FC = () => {
   const [data, setData] = useState<DashboardData | null>(null);
@@ -56,7 +55,7 @@ const DashboardPage: FC = () => {
   const criticalAlerts = data.alerts.filter(
     (a) => a.type === "critical"
   ).length;
-  const warningAlerts = data.alerts.filter((a) => a.type === "warning").length;
+  //   const warningAlerts = data.alerts.filter((a) => a.type === "warning").length;
 
   return (
     <section className={scss.dashboardPage}>
