@@ -37,6 +37,23 @@ export default function Header() {
         </Link>
 
         <nav className={styles.nav}>
+          <Link
+            href="/calculator"
+            className={styles.mobileNavLink}
+            onClick={closeMobileMenu}
+          >
+            <span className={styles.mobileNavIcon}>{"🧮"}</span>
+            Калькулятор
+          </Link>
+
+          <Link
+            href="/dashboard"
+            className={styles.mobileNavLink}
+            onClick={closeMobileMenu}
+          >
+            <span className={styles.mobileNavIcon}>{"📊"}</span>
+            Дашборд
+          </Link>
           <Link href="/solutions" className={styles.navLink}>
             Решения
           </Link>
