@@ -101,6 +101,23 @@ export default function Header() {
           </Link>
 
           <Link
+            href="/calculator"
+            className={styles.mobileNavLink}
+            onClick={closeMobileMenu}
+          >
+            <span className={styles.mobileNavIcon}>{"🧮"}</span>
+            Калькулятор
+          </Link>
+
+          <Link
+            href="/dashboard"
+            className={styles.mobileNavLink}
+            onClick={closeMobileMenu}
+          >
+            <span className={styles.mobileNavIcon}>{"📊"}</span>
+            Дашборд
+          </Link>
+          <Link
             href="/solutions"
             className={styles.mobileNavLink}
             onClick={closeMobileMenu}
